@@ -1,0 +1,13 @@
+{
+  "name": "astro-assistant",
+  "version": "1.0.0",
+  "description": "Asistente de IA para usuarios de Astro One (POS)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.16.0",
+    "dotenv": "^17.4.2"
+  }
+}
